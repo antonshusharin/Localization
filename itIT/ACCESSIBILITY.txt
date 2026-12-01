@@ -102,6 +102,8 @@ ACCESSIBILITY_GAMEPLAY_OPPONENT_TURN	Turno dell'avversario
 ACCESSIBILITY_GAMEPLAY_TURN_ENDED	Turno terminato	
 ACCESSIBILITY_GAMEPLAY_CHOICES_HIDDEN	Scelte nascoste	
 ACCESSIBILITY_GAMEPLAY_QUERY_REWIND	Riavvolgere?	
+ACCESSIBILITY_GAMEPLAY_QUERY_ASSEMBLE	Innesta {0}	0=name of the minion being assembled, e.g. Assembling {Murloc Tidehunter}
+ACCESSIBILITY_GAMEPLAY_ASSEMBLE_NO_SELECTION	È necessario selezionare una parte da innestare	Spoken when the user has not selected a part to add to the assembled minion, which is not allowed
 ACCESSIBILITY_GAMEPLAY_CARD_IN_ZONE_TRIGGERED	{0} si è attivato	0=full card name in zone e.g. {Your second Murloc Raider} triggered
 ACCESSIBILITY_GAMEPLAY_PLAYER_CARD_TRIGGERED	L'effetto del tuo {0} si è attivato	0=card name e.g. Your {Psyfiend} triggered
 ACCESSIBILITY_GAMEPLAY_OPPONENT_CARD_TRIGGERED	L'effetto del {0} dell'avversario si è attivato	0=card name e.g. Your opponent's {Psyfiend} triggered
@@ -394,6 +396,9 @@ ACCESSIBILITY_GAMEPLAY_POSITION_LOCATION_HELP	Premi {0} per posizionare questo l
 ACCESSIBILITY_GAMEPLAY_CHOICE_MODE_HELP	Usa i tasti freccia per navigare tra le opzioni. Premi {0} per sceglierne una. Premi {1} per ispezionare il tabellone di gioco		0=Enter key 1=tab key
 ACCESSIBILITY_GAMEPLAY_HIDDEN_CHOICE_HELP	Usa i tasti zona per ispezionare lo stato del tabellone di gioco. Premi {0} per tornare alle scelte	0=tab key
 ACCESSIBILITY_GAMEPLAY_REWIND_MODE_HELP	Usa i tasti zona per controllare lo stato del tabellone. Premi {0} per riavvolgere o {1} per mantenere lo stato attuale.	0=U key 1=J key
+ACCESSIBILITY_GAMEPLAY_ASSEMBLE_PARTS_HELP	Premi il tasto punto e virgola per visualizzare il servitore che si sta innestando. Usa i tasti freccia per esaminare le carte il cui testo può essere aggiunto al servitore innestato. Premi la parentesi quadra aperta per aggiungere la prima riga di testo della carta attualmente selezionata al servitore innestato, oppure la parentesi quadra chiusa per aggiungere la seconda riga di testo.	
+ACCESSIBILITY_GAMEPLAY_ASSEMBLE_TARGET_HELP	Usa i tasti freccia su e giù per visualizzare il servitore che si sta innestando. Premi {0} per tornare alle scelte di innesto.	0=backspace key
+ACCESSIBILITY_GAMEPLAY_ASSEMBLE_CONFIRM_HELP	Quando sarai soddisfatto del tuo servitore, premi {0} per crearlo.	=0enter key
 ACCESSIBILITY_GAMEPLAY_REROLL_CHOICE_HELP	Premi {0} per rilanciare	0=R key
 ACCESSIBILITY_GAMEPLAY_CHOOSE_TARGET_HELP	Usa {0} o i tasti zona per spostarti tra i bersagli disponibili. Premi {1} per scegliere un bersaglio o {2} per annullare	0=Tab key 1=Enter key 2=Backspace key
 ACCESSIBILITY_GAMEPLAY_ATTACK_WITH_MINION_HELP	Premi {0} per attaccare con questo servitore	0=Enter key
